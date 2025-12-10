@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');
+
+:root {
+    --dark : #090d25;
+    --green : #03fc73;
+    --green-2 : #1bb66170;
+    --yellow : #fffb00;
+    --yellow-2 : #ffee0070;
+    --blue : #00f7fff1;
+    --blue-2 : #00f7ff6e;
+}
+*,
+::before,
+::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Rubik Mono One", monospace;
+}
+
+.container {
+    height: 100vh;
+    background-color: var(--dark);
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    position: relative;
+    font-size: 1.3rem;
+    padding: 1rem 0.5rem;
+    width: 18rem;
+    background-color: transparent;
+    border-width: 0.3rem;
+    border-style: solid;
+    border-radius: 0.7rem;
+    cursor: pointer;
+}
+
+.btn,
+.btn::before,
+.btn::after {
+    transition: filter,box-shadow,color,background-color 200ms ease-in-out;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    bottom: -4.5rem;
+    transform: perspective(5rem) rotateX(50deg) scaleY(0.7);
+    filter: blur(2rem);
+}
+
+.btn-1 {
+    color: var(--green);
+    border-color: var(--green);
+    text-shadow: 0 0 0.5rem var(--green), 0 0 1rem var(--green);
+}
+
+.btn-1::before {
+    background-color: var(--green-2);
+}
+
+.btn-1:hover {
+    color: var(--dark);
+    background-color: var(--green);
+    box-shadow: 0 0 4rem var(--green);
+}
+
+.btn-1:hover::before {
+    background-color: var(--green);
+}
+
+.btn-2 {
+    color: var(--yellow);
+    border-color: var(--yellow);
+    text-shadow: 0 0 0.5rem var(--yellow), 0 0 1rem var(--yellow);
+}
+
+.btn-2::before {
+    background-color: var(--yellow-2);
+}
+.btn-2:hover {
+    color: var(--dark);
+    background-color: var(--yellow);
+    box-shadow: 0 0 4rem var(--yellow);
+}
+
+.btn-2:hover::before {
+    background-color: var(--yellow);
+}
+
+.btn-3 {
+    color: var(--blue);
+    border-color: var(--blue);
+    text-shadow: 0 0 0.5rem var(--blue), 0 0 1rem var(--blue);
+}
+
+.btn-3::before {
+    background-color: var(--blue-2);
+}
+.btn-3:hover {
+    color: var(--dark);
+    background-color: var(--blue);
+    box-shadow: 0 0 4rem var(--blue);
+}
+
+.btn-3:hover::before {
+    background-color: var(--blue);
+}
